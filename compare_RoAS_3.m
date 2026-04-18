@@ -7,7 +7,7 @@ alp = 1; % setting parameter: \alpha;
 
 close all
 for q = 3:16
-    compare_fig(alp, q, q+0, x, y);
+    compare_fig(alp, q, x, y);
 end
 
 save_fig = 0;
@@ -18,7 +18,7 @@ if save_fig == 1
     close all
 end
 
-function [sf, fs, rad, sf0] = compare_fig(alp, q, s, x, y)
+function [sf, fs, rad, sf0] = compare_fig(alp, q, x, y)
 [A, Sa, F] = Time_Matrix(alp, q);
 
 SF = Sa*F;
